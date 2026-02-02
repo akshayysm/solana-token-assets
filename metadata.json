@@ -1,0 +1,7 @@
+{
+  "name": "Deep Blue",
+  "symbol": "DBC",
+  "description": "My first SPL token on Solana Devnet",
+  "image": "https://raw.githubusercontent.com/akshayysm/solana-token-assets/refs/heads/main/deepblue.png",
+  "attributes": []
+}
